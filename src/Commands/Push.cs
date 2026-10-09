@@ -11,7 +11,7 @@ namespace SourceGit.Commands
             SSHKey = remote.PrivateSSHKey;
 
             var builder = new StringBuilder(1024);
-            builder.Append("push --progress --verbose ");
+            builder.Append("push --progress ");
             if (withTags)
                 builder.Append("--tags ");
             if (checkSubmodules)
@@ -34,7 +34,7 @@ namespace SourceGit.Commands
             SSHKey = remote.PrivateSSHKey;
 
             var builder = new StringBuilder(1024);
-            builder.Append("push --progress --verbose ");
+            builder.Append("push --progress ");
             if (force)
                 builder.Append("--force-with-lease ");
 

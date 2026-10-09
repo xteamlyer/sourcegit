@@ -11,7 +11,7 @@ namespace SourceGit.Commands
             SSHKey = sshKey;
 
             var builder = new StringBuilder(1024);
-            builder.Append("clone --progress --verbose ");
+            builder.Append("clone --progress ");
             if (!string.IsNullOrEmpty(extraArgs))
                 builder.Append(extraArgs).Append(' ');
             builder.Append(url.Quoted()).Append(' ');

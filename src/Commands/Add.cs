@@ -6,7 +6,7 @@
         {
             WorkingDirectory = repo;
             Context = repo;
-            Args = $"add --force --verbose --pathspec-from-file={pathspecFromFile.Quoted()}";
+            Args = $"add --force --pathspec-from-file={pathspecFromFile.Quoted()}";
         }
     }
 }
